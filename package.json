@@ -2,7 +2,7 @@
   "name": "student-attendance-tracker",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://YOUR_USERNAME.github.io/student-attendance-tracker",
+  "homepage": "https://mediboyinavamsimohanareddy.github.io/student-attendance-tracker",
   "type": "module",
   "scripts": {
     "dev": "vite",
